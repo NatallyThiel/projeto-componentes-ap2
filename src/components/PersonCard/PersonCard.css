@@ -1,0 +1,55 @@
+.person-card {
+  background-color: #777;
+
+  border-radius: 15px;
+
+  width: 170px;
+  height: 250px;
+
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+
+  transition: 0.2s;
+}
+
+.person-card:hover {
+  transform: translateY(-3px);
+}
+
+.person-image {
+  width: 80px;
+  height: 80px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  margin-bottom: 20px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+
+  gap: 6px;
+}
+
+.name {
+  color: white;
+
+  font-size: 14px;
+}
+
+.type,
+.status {
+  color: #f1f1f1;
+
+  font-size: 14px;
+}

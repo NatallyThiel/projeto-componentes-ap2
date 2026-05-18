@@ -1,0 +1,32 @@
+.location-container {
+  margin-bottom: 40px;
+}
+
+.location-container button {
+  width: 180px;
+  height: 45px;
+
+  border: none;
+  border-radius: 10px;
+
+  background-color: #5ea2f3;
+  color: white;
+
+  font-size: 18px;
+  cursor: pointer;
+
+  margin-bottom: 20px;
+}
+
+.location-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 20px;
+
+  margin-top: 20px;
+}
+
+.location-info div {
+  font-size: 24px;
+}
